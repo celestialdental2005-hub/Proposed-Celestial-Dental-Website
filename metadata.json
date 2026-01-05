@@ -1,0 +1,7 @@
+{
+  "name": "Celestial Dental Centre - Your Smile Matters",
+  "description": "A modern, glassmorphic dental clinic platform for Celestial Dental Centre, featuring AI-powered dental tips, appointment management, and patient dashboards.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
